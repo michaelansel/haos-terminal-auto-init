@@ -36,4 +36,4 @@ if command -v claude &>/dev/null; then
 fi
 
 echo "Installing Claude Code..."
-curl -fsSL https://claude.ai/install.sh | sh
+curl -fsSL https://claude.ai/install.sh | bash
