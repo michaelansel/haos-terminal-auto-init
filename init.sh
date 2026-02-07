@@ -6,6 +6,9 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 MARKER="/root/.initialized"
 INIT_DIR="$SCRIPT_DIR/init.d"
 
+# Ensure scripts can find tools installed to ~/.local/bin (e.g. claude)
+export PATH="$HOME/.local/bin:$PATH"
+
 # Exit if already initialized
 if [[ -f "$MARKER" ]]; then
     return 0 2>/dev/null || exit 0
